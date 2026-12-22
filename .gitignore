@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.log
+desktop.ini
+.DS_Store
+data/*.db
+data/*.sqlite
+data/*.sqlite3
